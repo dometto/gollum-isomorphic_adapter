@@ -1,0 +1,7 @@
+{
+  "private": true,
+  "dependencies": {
+    "@ruby/wasm-wasi": "2.7.1",
+    "isomorphic-git": "^1.46.0"
+  }
+}

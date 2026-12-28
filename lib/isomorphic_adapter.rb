@@ -1,0 +1,1 @@
+require_relative "isomorphic_adapter/git_layer_isomorphic"
